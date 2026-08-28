@@ -685,5 +685,22 @@
         "weak_actionability"
       ]
     }
+  },
+  {
+    "timestamp": "2026-08-26T01:42:22.163769+00:00",
+    "source": "junk-ml",
+    "type": "model_correction",
+    "details": {
+      "features_hash": 172480,
+      "predicted_label": 4,
+      "corrected_label": 2,
+      "confidence": 0.9,
+      "file_path": "/sdcard/Download/app.apk",
+      "pais_kind": "CORRECTED"
+    },
+    "model_info": {
+      "model_type": "junk-ml",
+      "version": "RandomForest"
+    }
   }
 ]
